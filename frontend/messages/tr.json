@@ -1,0 +1,157 @@
+{
+  "app": {
+    "title": "NexusReads",
+    "subtitle": "Yapay Zeka Destekli Sosyal Kütüphane",
+    "description": "Kitapları keşfet, yapay zeka önerileri al ve okuma topluluklarına katıl."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "library": "Kütüphane",
+    "shelves": "Kitaplığım",
+    "librarian": "AI Kütüphaneci",
+    "chat": "Kitap Kulüpleri",
+    "friends": "Arkadaşlar",
+    "profile": "Profil",
+    "settings": "Ayarlar",
+    "logout": "Çıkış Yap",
+    "login": "Giriş Yap",
+    "register": "Kayıt Ol"
+  },
+  "auth": {
+    "loginTitle": "Tekrar Hoş Geldin",
+    "loginSubtitle": "Okuma yolculuğuna devam et",
+    "registerTitle": "NexusReads'e Katıl",
+    "registerSubtitle": "Okuma macerana başla",
+    "username": "Kullanıcı Adı",
+    "email": "E-posta",
+    "password": "Şifre",
+    "confirmPassword": "Şifre Tekrar",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "loginButton": "Giriş Yap",
+    "registerButton": "Hesap Oluştur",
+    "noAccount": "Hesabın yok mu?",
+    "hasAccount": "Zaten hesabın var mı?",
+    "forgotPassword": "Şifreni mi unuttun?"
+  },
+  "home": {
+    "welcome": "Tekrar hoş geldin",
+    "continueReading": "Okumaya Devam Et",
+    "recommendations": "Senin İçin Öneriler",
+    "trending": "Trend Olanlar",
+    "friendActivity": "Arkadaş Aktiviteleri",
+    "readingStats": "Okuma İstatistikleri",
+    "booksRead": "Okunan Kitap",
+    "currentlyReading": "Şu An Okunan",
+    "pagesThisMonth": "Bu Ay Okunan Sayfa",
+    "readingStreak": "Okuma Serisi"
+  },
+  "library": {
+    "title": "Kütüphane",
+    "searchPlaceholder": "Kitap adı, yazar ara...",
+    "filters": "Filtreler",
+    "genre": "Tür",
+    "author": "Yazar",
+    "year": "Yıl",
+    "sort": "Sırala",
+    "sortOptions": {
+      "title": "Başlık",
+      "author": "Yazar",
+      "year": "Yıl",
+      "rating": "Puan",
+      "popular": "En Popüler"
+    },
+    "noResults": "Kitap bulunamadı",
+    "addToShelf": "Rafa Ekle",
+    "viewDetails": "Detayları Gör"
+  },
+  "shelves": {
+    "title": "Kitaplığım",
+    "read": "Okuduklarım",
+    "reading": "Şu An Okuyorum",
+    "wishlist": "İstek Listem",
+    "moveToRead": "Okundu Olarak İşaretle",
+    "moveToReading": "Okumaya Başla",
+    "moveToWishlist": "İstek Listesine Ekle",
+    "removeFromShelf": "Raftan Kaldır",
+    "empty": "Bu raf boş",
+    "emptyHint": "Kitap eklemek için kütüphaneyi gezin"
+  },
+  "book": {
+    "by": "yazan",
+    "pages": "sayfa",
+    "published": "Yayın Yılı",
+    "genre": "Tür",
+    "summary": "Özet",
+    "aiSummary": "AI Özeti",
+    "reviews": "Değerlendirmeler",
+    "similar": "Benzer Kitaplar",
+    "addReview": "Değerlendirme Yaz",
+    "startReading": "Okumaya Başla",
+    "markRead": "Okundu İşaretle"
+  },
+  "librarian": {
+    "title": "AI Kütüphaneci",
+    "subtitle": "Kişisel okuma arkadaşın",
+    "choosePersona": "Kütüphanecini Seç",
+    "personas": {
+      "academic": "Ciddi Akademisyen",
+      "academicDesc": "Akademik derinlik ve referanslarla dolu resmi öneriler",
+      "bookworm": "Heyecanlı Kitap Kurdu",
+      "bookwormDesc": "Enerjik ve tutkulu kitap sohbetleri, duygusal derinlik",
+      "storyteller": "Gizemli Hikaye Anlatıcısı",
+      "storytellerDesc": "Atmosferik ve anlatı odaklı, entrika dolu öneriler"
+    },
+    "quickActions": {
+      "mood": "Ruh halime göre kitap seç",
+      "similar": "Son kitabıma benzer 3 gizli cevher",
+      "analyze": "Okuma istatistiklerimi analiz et",
+      "surprise": "Beni şaşırt!"
+    },
+    "placeholder": "Kütüphaneciye kitaplar hakkında her şeyi sor...",
+    "thinking": "Kütüphaneci düşünüyor...",
+    "error": "Kütüphaneci şu an meşgul. Lütfen tekrar deneyin.",
+    "retry": "Tekrar Dene"
+  },
+  "chat": {
+    "title": "Kitap Kulüpleri",
+    "createRoom": "Oda Oluştur",
+    "joinRoom": "Katıl",
+    "members": "üye",
+    "online": "çevrimiçi",
+    "typing": "yazıyor...",
+    "typingMultiple": "yazıyorlar...",
+    "messagePlaceholder": "Bir mesaj yaz...",
+    "noMessages": "Henüz mesaj yok. Sohbeti başlat!",
+    "delivered": "İletildi",
+    "read": "Okundu",
+    "today": "Bugün",
+    "yesterday": "Dün"
+  },
+  "friends": {
+    "title": "Arkadaşlar",
+    "addFriend": "Arkadaş Ekle",
+    "requests": "Arkadaşlık İstekleri",
+    "accept": "Kabul Et",
+    "decline": "Reddet",
+    "remove": "Arkadaşı Kaldır",
+    "recommend": "Kitap Öner",
+    "activity": "Son Aktiviteler",
+    "noFriends": "Henüz arkadaşın yok",
+    "searchPlaceholder": "Kullanıcı ara..."
+  },
+  "common": {
+    "loading": "Yükleniyor...",
+    "error": "Bir şeyler ters gitti",
+    "retry": "Tekrar Dene",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "close": "Kapat",
+    "search": "Ara",
+    "noData": "Veri bulunamadı",
+    "seeAll": "Tümünü Gör",
+    "back": "Geri"
+  }
+}

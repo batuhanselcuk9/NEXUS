@@ -1,0 +1,157 @@
+{
+  "app": {
+    "title": "NexusReads",
+    "subtitle": "AI-Powered Social Library",
+    "description": "Discover books, get AI recommendations, and join reading communities."
+  },
+  "nav": {
+    "home": "Home",
+    "library": "Library",
+    "shelves": "My Shelves",
+    "librarian": "AI Librarian",
+    "chat": "Book Clubs",
+    "friends": "Friends",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Sign Out",
+    "login": "Sign In",
+    "register": "Sign Up"
+  },
+  "auth": {
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Sign in to your reading journey",
+    "registerTitle": "Join NexusReads",
+    "registerSubtitle": "Start your reading adventure",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "loginButton": "Sign In",
+    "registerButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "forgotPassword": "Forgot password?"
+  },
+  "home": {
+    "welcome": "Welcome back",
+    "continueReading": "Continue Reading",
+    "recommendations": "Recommended for You",
+    "trending": "Trending Now",
+    "friendActivity": "Friend Activity",
+    "readingStats": "Reading Stats",
+    "booksRead": "Books Read",
+    "currentlyReading": "Currently Reading",
+    "pagesThisMonth": "Pages This Month",
+    "readingStreak": "Reading Streak"
+  },
+  "library": {
+    "title": "Library",
+    "searchPlaceholder": "Search books by title, author...",
+    "filters": "Filters",
+    "genre": "Genre",
+    "author": "Author",
+    "year": "Year",
+    "sort": "Sort By",
+    "sortOptions": {
+      "title": "Title",
+      "author": "Author",
+      "year": "Year",
+      "rating": "Rating",
+      "popular": "Most Popular"
+    },
+    "noResults": "No books found",
+    "addToShelf": "Add to Shelf",
+    "viewDetails": "View Details"
+  },
+  "shelves": {
+    "title": "My Shelves",
+    "read": "Read",
+    "reading": "Currently Reading",
+    "wishlist": "Wishlist",
+    "moveToRead": "Mark as Read",
+    "moveToReading": "Start Reading",
+    "moveToWishlist": "Add to Wishlist",
+    "removeFromShelf": "Remove from Shelf",
+    "empty": "This shelf is empty",
+    "emptyHint": "Browse the library to add books"
+  },
+  "book": {
+    "by": "by",
+    "pages": "pages",
+    "published": "Published",
+    "genre": "Genre",
+    "summary": "Summary",
+    "aiSummary": "AI Summary",
+    "reviews": "Reviews",
+    "similar": "Similar Books",
+    "addReview": "Add Review",
+    "startReading": "Start Reading",
+    "markRead": "Mark as Read"
+  },
+  "librarian": {
+    "title": "AI Librarian",
+    "subtitle": "Your personal reading companion",
+    "choosePersona": "Choose Your Librarian",
+    "personas": {
+      "academic": "Serious Academic",
+      "academicDesc": "Formal, reference-heavy recommendations with scholarly depth",
+      "bookworm": "Enthusiastic Bookworm",
+      "bookwormDesc": "Energetic and passionate book discussions with emotional depth",
+      "storyteller": "Mysterious Storyteller",
+      "storytellerDesc": "Atmospheric and narrative-driven recommendations with intrigue"
+    },
+    "quickActions": {
+      "mood": "Pick a book for my mood",
+      "similar": "3 hidden gems like my last read",
+      "analyze": "Analyze my reading stats",
+      "surprise": "Surprise me!"
+    },
+    "placeholder": "Ask the librarian anything about books...",
+    "thinking": "The librarian is thinking...",
+    "error": "The librarian is currently busy. Please try again.",
+    "retry": "Try Again"
+  },
+  "chat": {
+    "title": "Book Clubs",
+    "createRoom": "Create Room",
+    "joinRoom": "Join",
+    "members": "members",
+    "online": "online",
+    "typing": "is typing...",
+    "typingMultiple": "are typing...",
+    "messagePlaceholder": "Type a message...",
+    "noMessages": "No messages yet. Start the conversation!",
+    "delivered": "Delivered",
+    "read": "Read",
+    "today": "Today",
+    "yesterday": "Yesterday"
+  },
+  "friends": {
+    "title": "Friends",
+    "addFriend": "Add Friend",
+    "requests": "Friend Requests",
+    "accept": "Accept",
+    "decline": "Decline",
+    "remove": "Remove Friend",
+    "recommend": "Recommend a Book",
+    "activity": "Recent Activity",
+    "noFriends": "No friends yet",
+    "searchPlaceholder": "Search users..."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "search": "Search",
+    "noData": "No data available",
+    "seeAll": "See All",
+    "back": "Back"
+  }
+}
